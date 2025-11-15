@@ -1,0 +1,8 @@
+pandas
+beautifulsoup4
+lxml
+openpyxl
+chardet
+scikit-learn
+Pillow
+PySide6
